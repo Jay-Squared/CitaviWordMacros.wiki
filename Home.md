@@ -2,7 +2,7 @@
 
 ### [CitaviMergePlaceholders](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviMergePlaceholders.bas)
 
-Der Name ist Programm. Markierte Nachweise werden zu einem Mehrfachnachweis verbunden (genau genommen: alle Nachweise werden zum ersten Nachweis hinzugefügt). Erfordert "[CitaviFieldHelperFunctions](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviFieldHelperFunctions.bas)" und die JSON-Funktionen von [hier](https://github.com/VBA-tools/VBA-JSON).
+Der Name ist Programm. Markierte Nachweise werden zu einem Mehrfachnachweis verbunden. Gemnau genommen werden alle Nachweise zum ersten Nachweis hinzugefügt, welcher dadurch – wenn er es nicht ohnehin schon war – zum Mehrfachnachweis wird. Das Makro erfordert, dass die "[CitaviFieldHelperFunctions](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviFieldHelperFunctions.bas)" und die JSON-Funktionen von [hier](https://github.com/VBA-tools/VBA-JSON) ebenfalls hinzugefügt werden.
 
 ### [CitaviMovePlaceholders](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviMovePlaceholders.bas)
 
