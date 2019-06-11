@@ -6,4 +6,4 @@ Der Name ist Programm. Markierte Nachweise werden zu einem Mehrfachnachweis verb
 
 ### [CitaviMovePlaceholders](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviMovePlaceholders.bas)
 
-Markierte (Mehrfach-)Nachweise werden in einem Rutsch in Fußnoten verschoben.
+Markierte (Mehrfach-)Nachweise werden in einem Rutsch in Fußnoten verschoben. Jeder (Mehrfach-) wird in eine eigene Fußnote umgewandelt.
