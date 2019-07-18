@@ -1,5 +1,9 @@
 ![The Citavi Macros in a Custom Ribbon](https://github.com/Jay-Squared/CitaviWordMacros/blob/resources/Word%20Custom%20Ribbon.png)
 
+Zur Installation sollten die hier vorhandenen Dateien als *.bas-Dateien gespeichert und in Words VBA-Editor als Modul in die Normal.dotm importiert werden.
+
+![Modulimport in Words VBA-Editor](https://github.com/Jay-Squared/CitaviWordMacros/blob/resources/ModuleImport.png)
+
 Die Makros erfordern im Regelfall, dass die "[CitaviFieldHelperFunctions](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviFieldHelperFunctions.bas)" und die JSON-Funktionen von [hier](https://github.com/VBA-tools/VBA-JSON) ebenfalls hinzugefügt werden.
 
 ### [CitaviMergePlaceholders](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviMergePlaceholders.bas)
