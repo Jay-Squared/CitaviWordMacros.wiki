@@ -10,22 +10,30 @@ Die Makros erfordern im Regelfall, dass die "[CitaviFieldHelperFunctions](https:
 
 ### Verweise
 
-Neben den Verweisen der [JSON-Funktionen](https://github.com/VBA-tools/VBA-JSON) sollte der normal.dotm auch ein Verweis auf Microsoft XML v 3.0 
+Die Verwendung der Makros erfordert, dass der normal.dotm ein paar [Verweise hinzugefügt](https://docs.microsoft.com/de-de/office/vba/language/how-to/check-or-add-an-object-library-reference) werden. 
+
+* Die [Json-Funktion](https://github.com/VBA-tools/VBA-JSON) erfordert einen Verweis auf die Microsoft-Scripting Runtime. 
+
+* Es ist auch besser, die [VBA-Dictionary-Klasse](https://github.com/VBA-tools/VBA-Dictionary) zu importieren. 
+
+Des Weiteren erfordern die hier verlinkten Makros die folgenden Verweise:
+
+* Microsoft XML v 3.0]
 
 ![Verweis auf Microsoft XML v 3.0](https://github.com/Jay-Squared/CitaviWordMacros/blob/resources/XMLReference.png)
 
-und die Microsoft Forms 2.0 hinzugefügt werden.
+* Microsoft Forms 2.0 hinzugefügt werden.
 
 ![Verweis auf Microsoft Forms 2.0](https://github.com/Jay-Squared/CitaviWordMacros/blob/resources/FormsReference.png)
 
 ### [CitaviCopyKnowledgeItemID](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviCopyKnowledgeItemID.bas)
 
-Die ID des mit dem markierten Nachweis verbundenen Wissenselements wird in die Zwischenablage eingefügt. Bei Mehrfachnachweisen wird allerdings nur die erste ID kopiert.
+Die ID des mit dem markierten (Mehrfach-)Nachweis verbundenen Wissenselements wird in die Zwischenablage eingefügt. Es reicht auch aus, wenn sich der Cursor nur innerhalb eines Nachweisfeldes befindet, es muss nicht das gesamte Feld markiert werden. Wird ein Mehrfachnachweis markiert oder steht der Cursor in einem Mehrfachnachweisfeld werden ggf. die IDs aller Nachweise innerhalb des Mehrfachnachweises kopiert, selbst wenn der Cursor oder die Markierung nur einen Einzelnachweis innerhalb eines Mehrfachnachweises erfasst. Wenn mehrere (Mehrfach-)Nachweise markiert sind, werden die IDs aller Mehrfachnachweise kopiert.
 
 ### [CitaviMergePlaceholders](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviMergePlaceholders.bas)
 
-Der Name ist Programm. Markierte Nachweise werden zu einem Mehrfachnachweis verbunden. Gemnau genommen werden alle Nachweise zum ersten Nachweis hinzugefügt, welcher dadurch – wenn er es nicht ohnehin schon war – zum Mehrfachnachweis wird. 
+Markierte Nachweise werden zu einem Mehrfachnachweis verbunden. Genau genommen werden alle Nachweise zum ersten Nachweis hinzugefügt, welcher dadurch – wenn er es nicht ohnehin schon war – zum Mehrfachnachweis wird. 
 
 ### [CitaviMovePlaceholders](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviMovePlaceholders.bas)
 
-Markierte (Mehrfach-)Nachweise werden in einem Rutsch in Fußnoten verschoben. Jeder (Mehrfach-) wird in eine eigene Fußnote umgewandelt.
+Markierte (Mehrfach-)Nachweise werden in einem Rutsch in Fußnoten verschoben. Jeder (Mehrfach-)Nachweis wird in eine eigene Fußnote umgewandelt.
