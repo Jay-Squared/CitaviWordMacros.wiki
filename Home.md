@@ -10,9 +10,13 @@ Die Makros erfordern im Regelfall, dass die "[CitaviFieldHelperFunctions](https:
 
 ### Verweise
 
-Neben den Verweisen der [JSON-Funktionen](https://github.com/VBA-tools/VBA-JSON) sollte der normal.dotm auch ein Verweis auf Microsoft XML v 3.0 hinzugefügt werden.
+Neben den Verweisen der [JSON-Funktionen](https://github.com/VBA-tools/VBA-JSON) sollte der normal.dotm auch ein Verweis auf Microsoft XML v 3.0 
 
 ![Verweis auf Microsoft XML v 3.0](https://github.com/Jay-Squared/CitaviWordMacros/blob/resources/XMLReference.png)
+
+und die Microsoft Forms 2.0 hinzugefügt werden.
+
+![Verweis auf Microsoft Forms 2.0](https://github.com/Jay-Squared/CitaviWordMacros/blob/resources/FormsReference.png)
 
 ### [CitaviCopyKnowledgeItemID](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviCopyKnowledgeItemID.bas)
 
