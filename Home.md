@@ -10,19 +10,21 @@ Die Makros erfordern im Regelfall, dass die "[CitaviFieldHelperFunctions](https:
 
 ### Verweise
 
-Die Verwendung der Makros erfordert, dass der normal.dotm ein paar [Verweise hinzugefügt](https://docs.microsoft.com/de-de/office/vba/language/how-to/check-or-add-an-object-library-reference) werden. 
+Die Verwendung der Makros erfordert, dass der normal.dotm [Verweise hinzugefügt](https://docs.microsoft.com/de-de/office/vba/language/how-to/check-or-add-an-object-library-reference) werden. 
 
-* Die [Json-Funktion](https://github.com/VBA-tools/VBA-JSON) erfordert einen Verweis auf die Microsoft-Scripting Runtime. 
+Für die [Json-Funktion](https://github.com/VBA-tools/VBA-JSON) sind die folgenden Verweise erforderlich:
 
-* Es ist auch besser, die [VBA-Dictionary-Klasse](https://github.com/VBA-tools/VBA-Dictionary) zu importieren. 
+* Microsoft-Scripting Runtime. 
 
-Des Weiteren erfordern die hier verlinkten Makros die folgenden Verweise:
+* Import der [VBA-Dictionary-Klasse](https://github.com/VBA-tools/VBA-Dictionary) 
 
-* Microsoft XML v 3.0]
+Des Weiteren erfordern die hier verlinkten Makros selber die folgenden Verweise:
+
+* Microsoft XML v 3.0
 
 ![Verweis auf Microsoft XML v 3.0](https://github.com/Jay-Squared/CitaviWordMacros/blob/resources/XMLReference.png)
 
-* Microsoft Forms 2.0 hinzugefügt werden.
+* Microsoft Forms 2.0
 
 ![Verweis auf Microsoft Forms 2.0](https://github.com/Jay-Squared/CitaviWordMacros/blob/resources/FormsReference.png)
 
