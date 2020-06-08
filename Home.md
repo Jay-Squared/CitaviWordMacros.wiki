@@ -30,7 +30,7 @@ Des Weiteren erfordern die hier verlinkten Makros selber die folgenden Verweise:
 
 ### [CitaviCopyKnowledgeItemID](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviCopyKnowledgeItemID.bas)
 
-Die ID des mit dem markierten (Mehrfach-)Nachweis verbundenen Wissenselements wird in die Zwischenablage eingefügt. Es reicht auch aus, wenn sich der Cursor nur innerhalb eines Nachweisfeldes befindet, es muss nicht das gesamte Feld markiert werden. Wird ein Mehrfachnachweis markiert oder steht der Cursor in einem Mehrfachnachweisfeld werden ggf. die IDs aller Nachweise innerhalb des Mehrfachnachweises kopiert, selbst wenn der Cursor oder die Markierung nur einen Einzelnachweis innerhalb eines Mehrfachnachweises erfasst. Wenn mehrere (Mehrfach-)Nachweise markiert sind, werden die IDs aller Mehrfachnachweise kopiert.
+Die ID des mit dem markierten (Mehrfach-)Nachweis verbundenen Wissenselements wird in die Zwischenablage eingefügt. Es reicht auch aus, wenn sich der Cursor nur innerhalb eines Nachweisfeldes befindet, es muss nicht das gesamte Feld markiert werden. Wird ein Mehrfachnachweis markiert oder steht der Cursor in einem Mehrfachnachweisfeld werden ggf. soweit vorhanden die IDs aller Nachweise innerhalb des Mehrfachnachweises kopiert, selbst wenn der Cursor oder die Markierung nur einen Einzelnachweis innerhalb eines Mehrfachnachweises erfasst. Wenn mehrere (Mehrfach-)Nachweise markiert sind, werden die IDs aller erfassten Mehrfachnachweise kopiert. Anhand der IDs kann innerhalb der Wissensorganisation in Citavi mithilfe des AddOns 
 
 ### [CitaviMergePlaceholders](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviMergePlaceholders.bas)
 
