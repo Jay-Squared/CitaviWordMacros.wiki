@@ -28,6 +28,10 @@ Des Weiteren erfordern die hier verlinkten Makros selber die folgenden Verweise:
 
 ![Verweis auf Microsoft Forms 2.0](https://github.com/Jay-Squared/CitaviWordMacros/blob/resources/FormsReference.png)
 
+* Microsoft VBSCripts Regular Expressions 5.5
+
+![Verweis auf Microsoft Forms 2.0](https://github.com/Jay-Squared/CitaviWordMacros/blob/resources/ReferencesRegExp.png)
+
 ### [CitaviCopyKnowledgeItemID](https://github.com/Jay-Squared/CitaviWordMacros/blob/master/CitaviCopyKnowledgeItemID.bas)
 
 Die ID des mit dem markierten (Mehrfach-)Nachweis verbundenen Wissenselements wird in die Zwischenablage eingefügt. Es reicht auch aus, wenn sich der Cursor nur innerhalb eines Nachweisfeldes befindet, es muss nicht das gesamte Feld markiert werden. Wird ein Mehrfachnachweis markiert oder steht der Cursor in einem Mehrfachnachweisfeld werden ggf. soweit vorhanden die IDs aller Nachweise innerhalb des Mehrfachnachweises kopiert, selbst wenn der Cursor oder die Markierung nur einen Einzelnachweis innerhalb eines Mehrfachnachweises erfasst. Wenn mehrere (Mehrfach-)Nachweise markiert sind, werden die IDs aller erfassten Mehrfachnachweise kopiert. Anhand der IDs kann innerhalb der Wissensorganisation in Citavi mithilfe des [AddOns QuotationsToolbox](https://github.com/Jay-Squared/QuotationsToolbox/wiki/Beschreibung#6-phase-die-arbeit-an-der-publikation-in-word) ein Filter erstellt werden, welcher so nur die Wissenselemente anzeigt, welche mit den markierten Nachweisen verbunden sind.
